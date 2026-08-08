@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+        }
+        body{
+            background-image: url(backgroung_img.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        #blur{
+            height: 1000px;
+            background: rgba(0,0,0,0.6);
+        }
+
+        header{
+            color:rgb(23, 9, 215);
+            display:flex;
+            justify-content: space-between;
+            margin-left: 70px;
+            margin-right: 60px;
+            font-size:25px;
+            padding: 20px;
+        }
+
+        #logo{
+            width: 200px;
+            height: 100px;
+            align-items: center;
+            margin-top:5px;
+            padding-top: 20px;
+        }
+
+        button{
+            font-size: 25px;
+            font-weight:bold;
+            padding: 10px;
+            margin-right: 40px;
+            border-radius:8px 25px;
+            background-color: rgb(232, 235, 239);
+            color: rgb(15, 4, 164)
+           
+        }
+
+        [type="submit"]{
+            background-color: red;
+            color: white;
+            font-size: 20px;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            margin-top: 40px;
+        }
+
+        #links{
+            font-size: 30px;
+            padding: 20px;
+            margin-top:35px;
+        }
+
+        .l{
+            text-decoration: none;
+            padding: 25px;
+            color: rgb(243, 234, 234);
+        }
+
+        main{
+            color: rgb(255, 255, 255);
+            text-align:center;
+            margin-top: 150px;
+        }
+
+        main h2{
+            font-size: 60px;
+        }
+        .mp{
+            font-size: 40px;
+            padding: 20px;
+            font-weight: bold;
+            color:rgb(38, 239, 7);
+        }
+
+        #mp2{
+            color: yellow;
+        }
+
+        section{
+            background-color: rgb(1, 0, 0);
+            padding: 18px 100px;
+            height: 490px;
+            margin-top: 430px;
+        }
+
+        .container{
+            display:flex;
+            margin: 20px;    
+            justify-content: space-evenly; 
+        }
+
+        #sh{
+            color:white;   
+        }
+
+        .cards{
+            background-color: white;
+            width:400px;
+            height:400px;
+            margin: 10px;
+            border-radius: 15px;
+        }
+        
+        .cards img{
+            width:100%;
+            height: 200px;
+            border-radius: 15px 15px 0px 0px;
+        }
+
+        .cardh{
+            color: rgb(15, 4, 164);
+            font-weight: bold;
+            text-align: center;
+            margin-top:5px;
+            font-size: 28px
+        }
+
+        .cards p{
+            font-size: 20px;
+            padding: 3px;
+            margin-top:5px;
+            margin-left: 8px;
+        }
+
+        .b1{
+             font-size: 20px;
+            color: rgb(238, 33, 115);
+            border-radius: 10px;
+            background-color: rgb(78, 30, 190);
+            margin-top: 20px;
+            margin-left: 80px
+        }
+
+        #section3{
+            height: 1000px;
+            margin-top:5px;
+        }
+
+        details{
+            margin: 10px;
+            font-size: 30px;
+            border-radius: 5px;
+            background-color: rgba(130, 129, 150,0.5);
+            color:rgb(225,225,225);
+            padding: 20px;
+            
+        }
+
+        details p{
+            font-size: 20px;
+            text-align: justify;
+            padding:10px;
+            color:rgb(211, 227, 239)
+        }
+
+    </style>
+</head>
+<body>
+    <div id="blur">
+    <header >
+        <div>
+            <h1> 
+                <img id=logo src="sssit_logo2.png">
+            </h1>
+        </div>
+        <div id=links>
+            <a href="task_webpage.html" class="l">Home</a>
+            <a href="courses.html" class="l">Courses</a>
+             <a href="placements.html" class="l">Placements</a>
+             <a href="address.html" class="l">Address</a>
+            <a href="contact.html" class="l">Contact</a>
+        </div>
+        <div>
+            <button>Since 1999</button>
+            <input type="submit" value="Login">
+        </div>
+    </header>
+
+    <main>
+        <h2>SSSIT Computer Education</h2>
+        <p class="mp">Best software Training Institute</p>
+        <p class="mp" id="mp2">Code-Create-Deploy-Succeed</p>
+    </main>
+
+    <section>
+        <h1 id="sh">Main Courses</h1>
+        <div class="container">
+        <div class="cards">
+            <img src="python_img1.png">
+        <div>
+            <h2 class="cardh">Python Full Stack</h2>
+            <p><b>Duration:</b> 6Months</p>
+            <p>Online/Ofline mode   </p>
+            <button class="b1">View Course</button>
+        </div>
+        </div>
+
+        <div class="cards">
+            <img src="java_img.jpg">
+        <div>
+            <h2 class="cardh">Java Full Stack</h2>
+            <p><b>Duration:</b> 6Months</p>
+            <p>Online/Ofline mode </p>
+            <button class="b1">View Course</button>
+        </div>
+        </div>
+
+       <div class="cards">
+            <img src="net_img.webp">
+        <div>
+            <h2 class="cardh">.Net Full Stack</h2>
+            <p><b>Duration:</b> 6Months</p>
+            <p>Online/Ofline mode   </p>
+            <button class="b1">View Course</button>
+        </div>
+        </div>
+
+        <div class="cards">
+            <img src="UI_img1.webp">
+        <div>
+            <h2 class="cardh">UI Full Stack</h2>
+            <p><b>Duration:</b> 6Months</p>
+            <p>Online/Ofline mode   </p>
+            <button class="b1">View Course</button>
+        </div>
+        </div>
+
+        </div>
+    </section>
+    <section id="section3">
+        <details>
+            <summary>About Us</summary>
+            <P>SSSIT Computer Education was founded in 1999 and it is located in KPHB, Hyderabad. The Institute provides courses like Fullstack Python, Fullstack Java, Python Fullstack with Django, UI Fullstack, React Fullstack, .NET Fullstack, Oracle, SQL-Server, UI Technologies and more courses. The Institute is known for its Industry Level Trainers, Expert Led Training Programs, Positive Learning Environment, Mentor Support and Guidance and Placement Assistance along with average batch size of 20 students per batch.</P>
+            <P>SSSIT Computer Education offers training in classroom and online modes and provides course completion certificates. The average course fee ranges from Rs. 2,000 to Rs. 30,000 (Depending on the course).</P>
+        </details>
+        <details>
+            <summary>Who Can Join?</summary>
+            <P>Students from any background can join our courses. Beginners and experienced learners are both welcome to improve their skills.</P>
+        </details>
+        <details>
+            <summary>Are the Courses Beginner Friendly?</summary>
+            <P>Yes, our courses start from the basics and gradually move to advanced topics. Easy explanations and practical examples are included.</P>
+        </details>
+        <details>
+            <summary>Will I Get a Certificate?</summary>
+            <P>Yes, certificates will be provided after successful course completion. They can help showcase your skills and learning.</P>
+        </details>
+        <details>
+            <summary>Will There Be Practical Projects?</summary>
+            <P>Yes, students will work on real-time projects and assignments. This helps in gaining hands-on experience and confidence.</P>
+        </details>
+        <details>
+            <summary>How Can I Enroll?</summary>
+            <P>You can enroll easily through our website registration form. Our team will guide you through the admission process.</P>
+        </details>
+        <details>
+            <summary>Is Placement Support Available?</summary>
+            <P>Yes, we provide career guidance and placement support for eligible students. Resume building and interview preparation are also included.</P>
+        </details>
+
+    </section>
+
+    
+</body>
+</html>
